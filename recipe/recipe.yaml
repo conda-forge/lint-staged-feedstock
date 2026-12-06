@@ -1,5 +1,5 @@
 context:
-  version: "17.6.3"
+  version: "17.7.0"
 
 package:
   name: lint-staged
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/lint-staged/-/lint-staged-${{ version }}.tgz
-  sha256: 8c6473f5473a86543bd6fc2e534bb944f5dff69209ced8e73db8fb15974cabf8
+  sha256: 8e0efe822deabafb13bc1b7f2c847cc4ab85e4347d0dbb47f5b4fad51b7463fa
 
 build:
   number: 0
